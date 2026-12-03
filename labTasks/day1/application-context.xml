@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+	<!-- bean definitions here -->
+<bean id="program02" class="day1.Emp">
+</bean>
+<bean id="program01" class="day1.FirstProgramme">
+</bean>
+<bean id="program03" class="day1.Student"><!-- give the blc class you want to ex3cute -->
+  <property name="studentId" value="101" ></property>
+  <property name="studentName" value="abc"></property>
+  <property name="course" value="java"></property>
+  <property name="fees" value="5000"></property>
+</bean>
+
+<bean id="department" class="day1.Department">
+<property name="departmentId" value = "0001"></property>
+<property name="departmentName" value = "IT"></property>
+</bean>	
+
+<bean id="employee" class="day1.Employee"> <!-- package name of class -->
+<property name="employeeId" value="101"></property>
+<property name="employeeName" value="yourName"></property>
+<property name="salary"  value="35000"></property>
+<property name="department" ref="department"></property>
+</bean>
+
+
+</beans>
