@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+	
+	<bean id="Address" class="day3.Address">
+	<constructor-arg value="514"></constructor-arg>
+	<constructor-arg value="Hitech"></constructor-arg>
+	<constructor-arg value="Hyderabad"></constructor-arg>
+	<constructor-arg value="Telangana"></constructor-arg>
+	<constructor-arg value="500001"></constructor-arg>
+	</bean>
+	<bean id="Student" class="day3.Student">
+	<property name="name" value="Rahul"></property>
+	<property name="rollNum" value="1"></property>
+	<property name="math" value="80"></property>
+	<property name="science" value="85"></property>
+	<property name="eng" value="75"></property>
+	<property name="phy" value="90"></property>
+	<property name="telugu" value="90"></property>
+	<property name="address" ref="Address"></property>
+	
+	
+	</bean>
+</beans>
