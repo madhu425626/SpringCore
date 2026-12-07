@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+<bean id="StudentManagemantSystem" class="day4.StudentManagemantSystem">
+<property name="studentId" value="123"></property>
+<property name="studentName" value="abc"></property>
+
+<property name="courses" >
+	<list>
+		<value>Java</value>
+		<value>Java1</value>
+		<value>Java2</value>
+		<value>Java2</value>
+	</list>
+</property>
+</bean>
+
+<bean id="EmployeeSkill" class="day4.EmployeeSkill">
+<property name="employeeId" value="1001"></property>
+<property name="employeeName" value="Amit"></property>
+<property name="employeeSkills">
+	<set>
+		<value>Java</value>
+		<value>SpringBoot</value>
+		<value>Hibernet</value>
+		<value>Sql</value>
+	</set>
+</property>
+</bean>
+
+<bean id="OnlineShoppingManagement" class="day4.OnlineShoppingManagement">
+
+		<constructor-arg value="501"></constructor-arg>
+		<constructor-arg value="Rohit"></constructor-arg>
+		<constructor-arg >
+		<list>
+			<value>Laptop</value>
+			<value>Mobile</value>
+			<value>Headphones</value>
+			<value>Mobile</value>
+		</list>
+		</constructor-arg>
+		<constructor-arg >
+		<set>
+			<value>Upi</value>
+			<value>Creditcard</value>
+			<value>DebitCard</value>
+			<value>GiftVoucher</value>
+		</set>
+		</constructor-arg>
+	
+	
+</bean>
+</beans>
+	
