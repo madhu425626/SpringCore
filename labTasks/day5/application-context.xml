@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+	<bean id="SMS" class="day5.SMS">
+		<constructor-arg value="101"></constructor-arg>
+		<constructor-arg value="Rahul"></constructor-arg>
+		
+		<property name="subjects">
+			<set>
+				<value>Java</value>
+				<value>Spring</value>
+				<value>Hibernate</value>
+			</set>
+		</property>
+		
+		<property name="skills">
+			<list>
+								<value>COmmunication</value>
+								<value>problem solving</value>
+								<value>programming</value>
+								<value>time management</value>
+				
+			</list>
+		</property>
+		
+		<property name="subjectMarks">
+			<map>
+				<entry key="Java" value="90"></entry>
+				<entry key="spring" value="90"></entry>
+				<entry key="Hibernate" value="90"></entry>
+			</map>
+		</property>
+		
+		<property name="hobbies">
+			<array>
+				<value>MEditation</value>
+				<value>Reading</value>
+				<value>Imageniation</value>
+			</array>
+		</property>
+	</bean>
+</beans>
