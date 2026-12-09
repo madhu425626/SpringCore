@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+
+	<bean id="Faculty" class="day6.task1.Faculty">
+		<property name="facultyId" value="001"></property>
+		<property name="facultyName" value="Sudarahan"></property>
+		<property name="specialization" value="maths"></property>
+	</bean>
+	
+	<bean id="College" class="day6.task1.College">
+		<property name="collegeName" value="KVHS"></property>
+		
+		<property name="studentNames">
+			<list>
+				<value>ravi</value>
+				<value>kiran</value>
+				<value>rahul</value>
+			</list>
+		</property>
+		
+		<property name="courses">
+			<set>
+				<value>html</value>
+				<value>css</value>
+				<value>js</value>
+			</set>
+		</property>
+		
+		<property name="facultyDetails">
+			<map>
+				<entry key="Faculty Details: " value-ref="Faculty"></entry>
+			</map>
+		</property>
+
+
+	</bean>
+</beans>

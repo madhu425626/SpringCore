@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+
+	<bean id	="Doctor" class ="day6.task2.Doctor">
+		<constructor-arg value=" 101"></constructor-arg>
+		<constructor-arg value=" Akhil"></constructor-arg>
+		<constructor-arg value=" Cardialogist"></constructor-arg>
+		<constructor-arg value=" 0"></constructor-arg>
+	</bean> 
+	
+	<bean id="Hospital" class="day6.task2.Hospital">
+		<constructor-arg value="SRI VENKATESHWARAPADHMAVATHI HOSPITALS"></constructor-arg>
+		<constructor-arg>
+			<list>
+				<value>dental</value>
+				<value>diagnosis</value>
+				<value>psycology</value>
+			</list>
+		</constructor-arg>
+		
+		<constructor-arg >
+			<set>
+				<value>free health checkup</value>
+				<value>free medicine</value>
+				<value>free operation</value>			
+			</set>
+		</constructor-arg>
+		
+		<constructor-arg >
+			<map>
+				<entry key="1" value-ref="Doctor"></entry>
+			</map>
+		</constructor-arg>
+	</bean>
+
+</beans>
+	

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+	http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jee
+	http://www.springframework.org/schema/jee/spring-jee.xsd">
+	
+	
+	<bean id="Product" class="day6.Product">
+		<property name="productId" value = "101"></property>
+		<property name="productName" value = "Iphone"></property>
+		<property name="price" value = "9999"></property>
+	</bean>	
+	
+	<bean id="Supplier" class="day6.Supplier">
+				<property name="supplierId" value = "201"></property>
+				<property name="supplierName" value = "Bluedart"></property>
+				<property name="location" value = "New Jersy"></property>
+				
+	</bean>
+	
+	<bean id="ShoppingStore" class="day6.ShoppingStore">
+		<constructor-arg value="Bluedart"></constructor-arg>
+		<constructor-arg >
+					<list>
+						<ref bean="Product"/>
+					</list>
+		
+		</constructor-arg>
+		
+		<constructor-arg>
+					<set>
+						<value>ONline Banking</value>
+						<value>UPI</value>
+						<value>CReditCard</value>
+					</set>
+		</constructor-arg>
+		
+		<constructor-arg>
+					<map>
+						<entry key="flipkart" value-ref ="Supplier" ></entry>
+					</map>
+		</constructor-arg>	
+	</bean>
+	
+</beans>
+	
